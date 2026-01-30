@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>To Do List App</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <!-- APP CONTAINER -->
+    <div class="container">
+
+        <!-- PROFILE -->
+        <section class="profile">
+            <div class="profile-text">
+                <strong id="userName">Your name</strong>
+                <span id="userRole">Your role</span>
+            </div>
+            <button id="editProfile">✏️</button>
+        </section>
+
+        <div class="date" id="currentDate"></div>
+
+        <!--  TAB HOME/ADD TASK  -->
+        <section id="homeTab" class="tab-content">
+
+            <!-- Input -->
+            <section class="input-area">
+                <textarea id="taskInput" placeholder="Tulis tugas..."></textarea>
+                <input type="date" id="dueDate" />
+                <select id="priority">
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+                <button id="addTask">Submit</button>
+
+            </section>
+
+
+            <section id="homeTodoWrap">
+                <h3>TO DO</h3>
+                <section id="homeDeleteWrap"></section>
+            </section>
+
+             <section id="homeDoneWrap">
+                <h3>DONE</h3>
+            </section>
+        </section>
+
+        <!--  TAB TO DO  -->
+        <section id="todoTab" class="tab-content hidden">
+            <h3>TO DO</h3>
+            <section id="todoWrap"></section>
+            <section id="todoDeleteWrap"></section>
+        </section>
+
+        <!--  TAB DONE  -->
+        <section id="doneTab" class="tab-content hidden">
+            <h3>DONE</h3>
+            <section id="doneWrap"></section>
+        </section>
+
+        <ul id="todoList"></ul>
+        <ul id="doneList"></ul>
+
+        <button id="deleteAll" class="danger">Delete All</button>
+
+
+    </div>
+
+    <!--  NAVIGATION  -->
+    <nav class="bottom-nav">
+        <button class="active" data-tab="home">Home</button>
+        <button data-tab="todo">To Do</button>
+        <button data-tab="done">Done</button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
